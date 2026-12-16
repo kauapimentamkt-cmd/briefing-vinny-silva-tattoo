@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefing do site — Vinny Silva Tattoo</title>
+<meta name="claude:search" content="Formulário de briefing para o site de um estúdio de tatuagem, para responder pelo celular em etapas. Cada etapa tem perguntas curtas, opções para tocar e um guia de fotos. No final as respostas são montadas numa mensagem para enviar pelo WhatsApp ou copiar. Visual preto e branco, com barra de progresso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#0c0c0c);--card:light-dark(#fff,#161616);--ink:light-dark(#0c0c0c,#f2f2f0);--mut:light-dark(#62625e,#a3a39e);--line:light-dark(#e2e2de,#2a2a2a);--soft:light-dark(#ececea,#1f1f1f);--inv:light-dark(#fff,#0c0c0c);--ok:light-dark(#137a43,#4ccf83);--warn:light-dark(#a3390b,#ff9a6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input,textarea{font:inherit;color:inherit}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top-in{max-width:720px;margin:0 auto;padding:12px 18px 10px;display:flex;align-items:center;gap:12px}
+.brand{font-weight:800;letter-spacing:-.02em;font-size:15px;white-space:nowrap}
+.brand span{color:var(--mut);font-weight:500}
+.cnt{margin-left:auto;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:3px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--ink);transition:width .35s cubic-bezier(.22,1,.36,1)}
+main{max-width:720px;margin:0 auto;padding:28px 18px 130px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.03;letter-spacing:-.035em;margin:6px 0 14px;font-weight:800}
+h2{font-size:clamp(28px,6.4vw,40px);line-height:1.05;letter-spacing:-.03em;margin:4px 0 10px;font-weight:800}
+.kick{font-size:13px;color:var(--mut);font-weight:600}
+.lead{color:var(--mut);margin:0 0 22px;max-width:60ch}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 16px 18px;margin:0 0 12px}
+.q>label,.q>.ql{display:block;font-weight:600;line-height:1.35;margin-bottom:10px}
+.req{font-size:12px;font-weight:600;color:var(--warn);margin-left:6px;white-space:nowrap}
+.hint{display:block;font-size:13.5px;color:var(--mut);margin:-4px 0 10px;font-weight:400}
+input[type=text],input[type=url],input[type=email],input[type=tel],textarea,.num input{width:100%;font-size:16px;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:12px 13px;outline:none;transition:border-color .15s}
+textarea{min-height:92px;resize:vertical;line-height:1.45}
+input:focus,textarea:focus{border-color:var(--ink)}
+.num{display:flex;align-items:center;gap:8px}
+.num input{max-width:170px}
+.num b{font-weight:600;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:9px 15px;border:1px solid var(--line);border-radius:999px;background:var(--bg);cursor:pointer;font-size:15px;font-weight:500;line-height:1.2;transition:background .15s,color .15s,border-color .15s}
+.chips input:checked+label{background:var(--ink);color:var(--inv);border-color:var(--ink)}
+.chips input:focus-visible+label,.btn:focus-visible,summary:focus-visible,.jump:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.sty{display:grid;gap:10px}
+.sty .row{display:grid;gap:8px;padding:12px 0;border-top:1px solid var(--line)}
+.sty .row:first-child{border-top:0;padding-top:0}
+.sty .nm{font-weight:600}
+.sty .chips label{min-height:40px;padding:7px 13px;font-size:14px}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:12px 18px calc(12px + env(safe-area-inset-bottom))}
+.nav-in{max-width:720px;margin:0 auto;display:flex;gap:10px;align-items:center}
+.btn{appearance:none;border:1px solid var(--ink);background:var(--ink);color:var(--inv);border-radius:999px;min-height:50px;padding:12px 22px;font-weight:700;font-size:16px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:transform .12s,opacity .15s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.grow{flex:1}
+.btn[hidden]{display:none}
+.saved{font-size:12.5px;color:var(--mut);text-align:center;margin-top:8px}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:18px;margin:0 0 12px;overflow:hidden}
+.guide summary{cursor:pointer;list-style:none;padding:16px;font-weight:700;display:flex;align-items:center;gap:10px;min-height:44px}
+.guide summary::-webkit-details-marker{display:none}
+.guide summary::after{content:"+";margin-left:auto;font-size:22px;font-weight:400;line-height:1}
+.guide[open] summary::after{content:"–"}
+.guide .gb{padding:0 16px 16px;border-top:1px solid var(--line)}
+.guide h4{margin:16px 0 6px;font-size:15px}
+.guide ul{margin:0;padding-left:18px}
+.guide li{margin:4px 0;font-size:15px}
+.intro-list{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}
+.intro-list li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;gap:12px;align-items:flex-start}
+.intro-list b{display:inline-grid;place-items:center;width:26px;height:26px;flex:none;border-radius:50%;background:var(--ink);color:var(--inv);font-size:13px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.jump{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-size:13.5px;cursor:pointer;min-height:36px;display:inline-flex;align-items:center;gap:6px}
+.jump .d{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.jump.done .d{background:var(--ok)}
+.jump.part .d{background:var(--warn)}
+.sum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 16px}
+.sum div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.sum b{display:block;font-size:30px;letter-spacing:-.03em;line-height:1.1}
+.sum span{font-size:13.5px;color:var(--mut)}
+.miss{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:0 0 16px}
+.miss p{margin:0 0 8px;font-weight:600}
+.miss .steps{margin:0}
+.send{display:grid;gap:10px;margin:0 0 14px}
+.wa svg{width:20px;height:20px;flex:none}
+pre.prev{white-space:pre-wrap;word-break:break-word;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font:14px/1.5 "Inter Tight",system-ui,sans-serif;max-height:340px;overflow:auto;margin:0}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,10px);background:var(--ink);color:var(--inv);padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.note{font-size:14px;color:var(--mut);margin:14px 0 0}
+.fade{animation:fd .35s cubic-bezier(.22,1,.36,1)}
+@keyframes fd{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in"><div class="brand">Vinny Silva Tattoo <span>· briefing do site</span></div><div class="cnt" id="cnt"></div></div>
+  <div class="bar"><i id="bar"></i></div>
+</header>
+<main id="main"><h1>Briefing do site</h1><p class="lead">Carregando as perguntas…</p></main>
+<nav class="nav"><div class="nav-in">
+  <button class="btn ghost" id="back" type="button">Voltar</button>
+  <button class="btn grow" id="next" type="button">Começar</button>
+</div></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const NUM='5524998132797'; // número de quem recebe (só dígitos, com 55). Vazio: o WhatsApp pergunta para quem enviar.
+const KEY='vinny-briefing-v1';
+const SN=['Sim','Não'];
+const SECS=[
+{t:'Marca',d:'Como o estúdio aparece no site. Hoje tem “Vinny Tatoo” num lugar e “Vinny Silva Tattoo” na logo.',f:[
+ {k:'nome',q:'Nome oficial do estúdio, do jeito que deve aparecer',ty:'c',o:['Vinny Silva Tattoo','Vinny Tatoo','Vinny Tattoo','Outro (escrevo abaixo)'],r:1},
+ {k:'nome_outro',q:'Se for outro nome, qual?',ty:'t',ph:'Ex.: Studio Vinny Silva'},
+ {k:'chamado',q:'Como prefere ser chamado no site?',ty:'c',o:['Vinny','Vinny Silva','Outro']},
+ {k:'logo',q:'Logo em arquivo original',h:'Vetor (.ai, .svg, .pdf) ou PNG grande com fundo transparente.',ty:'c',o:['Mando junto no WhatsApp','Não tenho o arquivo','Quero uma logo nova']},
+ {k:'simbolo',q:'Tem versão da logo só com o símbolo ou as iniciais?',ty:'c',o:SN},
+ {k:'slogan',q:'Frase ou slogan que você usa (da bio do Instagram, por exemplo)',ty:'t'},
+ {k:'diferencial',q:'Em uma frase: o que faz o seu trabalho ser diferente?',ty:'a',ph:'Fala do seu jeito, sem medo.'},
+ {k:'palavras',q:'Três palavras que definem o estúdio',ty:'t',ph:'Ex.: autoral, preciso, acolhedor'},
+ {k:'cnpj',q:'CNPJ ou nome empresarial para o rodapé (se tiver)',ty:'t'}]},
+{t:'Sobre você',d:'Isso vira a parte “Quem desenha é quem tatua”. História real convence muito mais.',f:[
+ {k:'ano_ini',q:'Ano em que começou a tatuar',ty:'n',ph:'Ex.: 2012',r:1},
+ {k:'ano_est',q:'Ano em que abriu o estúdio',h:'Hoje o site diz 2014.',ty:'n',ph:'Ex.: 2014'},
+ {k:'historia',q:'Como começou na tatuagem? Conte em poucas linhas',ty:'a'},
+ {k:'aprendeu',q:'Onde aprendeu',ty:'c',o:['Curso','Com um mestre / outro tatuador','Sozinho','Um pouco de cada']},
+ {k:'cursos',q:'Cursos, convenções ou prêmios que vale citar',ty:'a'},
+ {k:'outros_est',q:'Já trabalhou em outros estúdios ou cidades? Quais?',ty:'t'},
+ {k:'inspira',q:'De onde vem a sua inspiração?',ty:'t',ph:'Skate, rua, arte, música…'},
+ {k:'frase',q:'Uma frase sua sobre o seu trabalho, para aparecer em destaque',ty:'a'},
+ {k:'equipe',q:'Atende sozinho ou tem alguém ajudando?',ty:'c',o:['Sozinho','Tem recepção','Tem auxiliar']}]},
+{t:'Contato e horários',d:'Já temos o WhatsApp +55 24 98176-0209 e o Instagram @vinny.silva.tattoo.art.',f:[
+ {k:'wa_ok',q:'Esse WhatsApp é o que recebe os orçamentos?',ty:'c',o:['Sim','Não, é outro (escrevo abaixo)'],r:1},
+ {k:'wa_outro',q:'Se for outro número, qual?',ty:'tel',ph:'(24) 9…'},
+ {k:'endereco',q:'Endereço completo do estúdio, com CEP',ty:'a',r:1},
+ {k:'referencia',q:'Ponto de referência',ty:'t'},
+ {k:'end_mostrar',q:'Pode mostrar o endereço completo no site?',ty:'c',o:['Pode mostrar tudo','Só bairro e cidade']},
+ {k:'maps',q:'Link do estúdio no Google Maps',h:'No Maps: abra o estúdio, toque em Compartilhar e cole aqui.',ty:'url',ph:'https://maps.app.goo.gl/…'},
+ {k:'horarios',q:'Dias e horários de atendimento',ty:'a',ph:'Ex.: terça a sábado, 10h às 19h'},
+ {k:'marcado',q:'Como atende?',ty:'c',o:['Só com hora marcada','Também atendo quem chega']},
+ {k:'acesso',q:'Tem estacionamento perto ou acessibilidade?',ty:'t'},
+ {k:'email',q:'E-mail de contato',ty:'email'},
+ {k:'redes',q:'Outras redes (TikTok, Facebook, YouTube…)',ty:'t',ph:'Cole os links ou os @'}]},
+{t:'Estilos',d:'O que você realmente faz e qual é o seu carro-chefe. Toque numa opção em cada linha.',f:[
+ {k:'estilos',ty:'sty',o:['Fine line','Blackwork','Realismo preto e cinza','Realismo colorido','Old school','Neo tradicional','Aquarela','Pontilhismo','Lettering','Oriental','Cobertura (cover up)','Reforma de tattoo antiga']},
+ {k:'estilo_outro',q:'Algum outro estilo que você faz?',ty:'t'},
+ {k:'nao_faz',q:'Algum pedido que você não faz?',ty:'t',ph:'Ex.: rosto, mãos, nome de ex'},
+ {k:'flash',q:'Trabalha com flash (desenhos prontos)?',ty:'c',o:['Flash e projetos exclusivos','Só projetos exclusivos','Só flash']},
+ {k:'outros_serv',q:'Faz outro serviço além de tatuagem?',ty:'t',ph:'Piercing, remoção…'}]},
+{t:'Fotos',d:'As fotos são o que mais vende no site. Abra o guia abaixo antes de separar.',guide:1,f:[
+ {k:'fotos_link',q:'Link da pasta com as fotos',h:'Google Drive ou WeTransfer. Se for mandar pelo WhatsApp, envie como documento (não como foto) logo depois desta mensagem.',ty:'url',ph:'https://drive.google.com/…'},
+ {k:'fotos_envio',q:'Como vai mandar as fotos?',ty:'c',o:['Pelo link acima','Pelo WhatsApp, como documento','Ainda vou separar']},
+ {k:'autoriza',q:'Os clientes das fotos autorizaram aparecer no site?',ty:'c',o:['Sim, todos','Alguns (eu separo)','Ainda vou perguntar'],r:1},
+ {k:'portf_fonte',q:'O portfólio do site deve ser…',ty:'c',o:['Fotos escolhidas a dedo','Puxado do Instagram']},
+ {k:'favorita',q:'Qual tattoo é a sua favorita, para ficar em destaque?',ty:'t',ph:'Descreva ou diga o nome do arquivo'},
+ {k:'checklist',q:'O que você já separou',ty:'m',o:['15 a 30 melhores tatuagens','A peça favorita','3 a 6 fotos de cada estilo principal','Algumas já cicatrizadas','Antes e depois de coberturas','Retrato de rosto','Você trabalhando','Mãos e máquina de perto','Desenho, stencil e processo','Maca, bancada, material e autoclave','Fachada e foto geral do estúdio','Vídeos curtos (opcional)']}]},
+{t:'Preços',d:'O orçamento do site calcula a faixa de preço sozinho. Com os seus valores ele sai certo. Pode chutar por alto.',f:[
+ {k:'p_min',q:'Valor mínimo de uma tattoo',ty:'rs',r:1},
+ {k:'p_hora',q:'Valor por hora de trabalho',ty:'rs'},
+ {k:'sessao_h',q:'Uma sessão dura no máximo quantas horas?',ty:'n',suf:'horas'},
+ {k:'sinal',q:'Sinal para reservar a data',ty:'t',ph:'Ex.: 30% ou R$ 100'},
+ {k:'tam',q:'Tamanho mínimo e máximo que você faz',ty:'t',ph:'Ex.: 3 a 40 cm'},
+ {k:'p5',q:'Fine line preta no antebraço, até 5 cm',ty:'rs'},
+ {k:'p10',q:'Mesma coisa, com 10 cm',ty:'rs'},
+ {k:'p15',q:'Com 15 cm',ty:'rs'},
+ {k:'p20',q:'Com 20 cm',ty:'rs'},
+ {k:'p30',q:'Com 30 cm',ty:'rs'},
+ {k:'pfech',q:'Fechamento de braço, perna ou costas (por sessão)',ty:'rs'},
+ {k:'aj',q:'Quanto cada escolha aumenta o preço? (em %)',h:'0 = mesmo preço. Deixe em branco se não souber.',ty:'pct',o:['Blackwork','Realismo','Old school','Aquarela','Pontilhismo','Costela, mão, pescoço ou pé','Costas ou peito','Colorida','Cobertura','Reforma']},
+ {k:'mostrar_valor',q:'O site deve mostrar a faixa de valor?',ty:'c',o:['Sim, mostrar a estimativa','Não, só mandar o pedido pro WhatsApp']},
+ {k:'parcela',q:'Parcelamento',ty:'t',ph:'Ex.: até 3x sem juros'},
+ {k:'pagto',q:'Formas de pagamento',ty:'m',o:['Pix','Cartão de crédito','Cartão de débito','Dinheiro']}]},
+{t:'Agenda e regras',d:'Essas regras aparecem no orçamento e nas dúvidas. Deixar claro evita discussão no WhatsApp.',f:[
+ {k:'agenda',q:'Para quando está a agenda aberta hoje?',h:'O site diz “janeiro”.',ty:'t'},
+ {k:'antecede',q:'Com quanto tempo de antecedência costuma agendar?',ty:'t'},
+ {k:'sinal_desc',q:'O sinal é descontado do valor final?',ty:'c',o:SN,r:1},
+ {k:'sinal_dev',q:'O sinal é devolvido se o cliente desistir?',ty:'c',o:['Sim','Não','Depende']},
+ {k:'remarca',q:'Até quantos dias antes dá para remarcar sem perder o sinal?',ty:'t'},
+ {k:'falta',q:'E se o cliente faltar sem avisar?',ty:'t'},
+ {k:'atraso',q:'Tolerância de atraso',ty:'t',ph:'Ex.: 15 minutos'},
+ {k:'menor',q:'Tatua menor de idade com autorização dos pais?',ty:'t',ph:'Ex.: só a partir de 16'},
+ {k:'desenho_antes',q:'O desenho é enviado antes? Quantas alterações estão incluídas?',ty:'t'},
+ {k:'retoque',q:'Tem retoque grátis? Em quanto tempo?',ty:'t'},
+ {k:'acomp',q:'Pode levar acompanhante?',ty:'c',o:['Sim','Não','Só um']},
+ {k:'eventos',q:'Faz evento ou promoção fixa? (flash day, Sexta 13…)',ty:'t'}]},
+{t:'Processo e segurança',d:'O site mostra as etapas do atendimento, a segurança e a máquina por dentro. Os textos de hoje são genéricos.',f:[
+ {k:'etapas',q:'O site usa 4 etapas: Criação, Posicionamento, Sessão e Cicatrização. Bate com o seu jeito?',ty:'c',o:['Sim, está certo','Mais ou menos (explico abaixo)']},
+ {k:'etapas_obs',q:'Como funciona a criação do desenho?',ty:'a',ph:'Conversa, rascunho, prazo…'},
+ {k:'bio',q:'O site diz: agulhas descartáveis abertas na frente do cliente, autoclave e tintas veganas. Tudo verdade?',ty:'c',o:['Sim, tudo','Quase (corrijo abaixo)'],r:1},
+ {k:'bio_obs',q:'O que tirar ou trocar?',ty:'t'},
+ {k:'tintas',q:'Marca das tintas que você usa',ty:'t'},
+ {k:'alvara',q:'Tem alvará da Vigilância Sanitária?',ty:'c',o:['Sim, pode citar','Sim, mas não citar','Não']},
+ {k:'filme',q:'Usa filme de cicatrização (tipo Second Skin)? Qual?',ty:'t'},
+ {k:'maquina',q:'Marca e modelo da sua máquina principal',ty:'t'},
+ {k:'cartucho',q:'Usa cartucho ou agulha tradicional?',ty:'c',o:['Cartucho','Agulha tradicional','Os dois']},
+ {k:'maq_dest',q:'Algo da máquina para destacar?',ty:'t',ph:'Sem fio, leve, silenciosa…'}]},
+{t:'Cuidados',d:'Viram a parte de pós-tattoo e preparação para a sessão.',f:[
+ {k:'cuidados',q:'Passo a passo de cuidados que você passa para o cliente',ty:'a'},
+ {k:'pomada',q:'Pomada ou sabonete que você indica',ty:'t'},
+ {k:'evitar',q:'O que evitar e por quantos dias?',ty:'t',ph:'Sol, piscina, mar, academia…'},
+ {k:'dia_sessao',q:'Recomendações para o dia da sessão',ty:'t',ph:'Comer antes, bebida, roupa…'}]},
+{t:'Números e depoimentos',d:'O site mostra números de exemplo. Número inventado não pode ficar no ar, então chute só o que for real.',f:[
+ {k:'n_tat',q:'Tatuagens feitas (hoje está 4.000+)',ty:'t'},
+ {k:'n_volta',q:'Clientes que voltam (hoje está 98%)',ty:'t'},
+ {k:'n_cob',q:'Coberturas e reformas (hoje está 1.200+)',ty:'t'},
+ {k:'google',q:'Nota e quantidade de avaliações no Google',ty:'t',ph:'Ex.: 4,9 com 120 avaliações'},
+ {k:'depo',q:'Depoimentos de clientes',h:'Mande 3 a 6 prints (WhatsApp ou Google) junto com as fotos, com autorização.',ty:'c',o:['Mando os prints','Não tenho agora']},
+ {k:'seguid',q:'Mostrar o número de seguidores do Instagram?',ty:'c',o:SN},
+ {k:'midia',q:'Já saiu em jornal, revista, TV ou podcast? Tem link?',ty:'t'},
+ {k:'famoso',q:'Tatuou alguém conhecido que topa aparecer?',ty:'t'}]},
+{t:'Dúvidas frequentes',d:'Responda do seu jeito, em uma ou duas frases. Isso corta muita mensagem repetida no WhatsApp.',f:[
+ {k:'f_dor',q:'Dói muito? Quais lugares doem mais?',ty:'a'},
+ {k:'f_cicat',q:'Quanto tempo demora para cicatrizar?',ty:'t'},
+ {k:'f_saude',q:'Pode tatuar gripado, grávida ou tomando remédio?',ty:'t'},
+ {k:'f_alcool',q:'Pode beber antes da sessão?',ty:'t'},
+ {k:'f_foto',q:'Faz desenho a partir de foto da internet?',ty:'t'},
+ {k:'f_cobre',q:'Cobre tatuagem antiga ou mal feita?',ty:'t'},
+ {k:'f_peq',q:'Faz tatuagem pequena?',ty:'t'},
+ {k:'f_sess',q:'Dá para dividir uma tattoo grande em várias sessões?',ty:'t'},
+ {k:'f_vale',q:'Tem vale-presente?',ty:'c',o:SN},
+ {k:'f_outra',q:'Outra pergunta que você recebe toda semana (e a resposta)',ty:'a'}]},
+{t:'Visual',d:'O site está em preto e branco até as cores serem definidas.',f:[
+ {k:'cor',q:'Quer manter preto e branco ou ter uma cor de destaque?',ty:'c',o:['Manter preto e branco','Ter uma cor (escrevo abaixo)']},
+ {k:'cor_qual',q:'Qual cor? O estúdio tem cores próprias?',ty:'t'},
+ {k:'refs',q:'Sites ou perfis de estúdios que você acha bonitos',ty:'a',ph:'Cole os links'},
+ {k:'nao_quer',q:'Algo que você NÃO quer ver no site',ty:'t'},
+ {k:'anim',q:'Gostou da animação da máquina na abertura?',ty:'c',o:['Gostei muito','Gostei, mas mudaria algo','Não gostei']},
+ {k:'anim_obs',q:'O que mudaria?',ty:'t'},
+ {k:'tom',q:'Textos do site',ty:'c',o:['Mais sérios','Mais descontraídos, do meu jeito']},
+ {k:'idioma',q:'Precisa de versão em outra língua?',ty:'c',o:['Não','Inglês','Espanhol','Inglês e espanhol']}]},
+{t:'Domínio e extras',d:'Últimas perguntas, prometo.',f:[
+ {k:'dominio',q:'Já tem domínio (ex.: vinnysilvatattoo.com.br)?',ty:'c',o:['Já tenho (escrevo abaixo)','Não tenho']},
+ {k:'dominio_obs',q:'Qual domínio, ou 2 a 3 opções que você prefere',ty:'t'},
+ {k:'email_pro',q:'E-mail profissional',ty:'c',o:['Já tenho','Quero criar junto','Não preciso']},
+ {k:'analytics',q:'Quer acompanhar visitas e cliques no WhatsApp?',ty:'c',o:SN},
+ {k:'atualiza',q:'Quem vai atualizar o portfólio depois?',ty:'c',o:['Eu mesmo','Você (designer)']},
+ {k:'obs',q:'Mais alguma coisa que você quer falar?',ty:'a'}]}
+];
+
+const GUIDE=`<details class="guide"><summary>Guia das fotos: o que mandar e como tirar</summary><div class="gb">
+<h4>1. Suas melhores tatuagens</h4><ul><li><b>15 a 30 trabalhos</b>, só os de que você mais tem orgulho. Melhor 15 incríveis do que 60 medianas.</li><li><b>A peça favorita</b>, que abre o portfólio em destaque.</li><li><b>3 a 6 fotos de cada estilo</b> que você quer atrair.</li><li><b>Cicatrizadas também</b>: provam que o traço segura. Se tiver a mesma peça fresca e curada, mande as duas.</li><li><b>Coberturas com antes e depois</b>, no mesmo ângulo e na mesma luz.</li></ul>
+<h4>2. Você</h4><ul><li><b>Retrato de rosto</b>, fundo limpo, luz de janela de lado.</li><li><b>Você trabalhando</b>, de luva, com a máquina, concentrado.</li><li><b>Mãos e máquina de perto</b>, a agulha na pele.</li><li><b>Uma foto mais solta</b> no estúdio, desenhando ou na bancada.</li><li>Peça para alguém tirar. Selfie não serve aqui.</li></ul>
+<h4>3. Processo</h4><ul><li>O desenho no papel ou no iPad, e os flashes.</li><li>O stencil aplicado na pele.</li><li>Uma sequência: desenho → stencil → sessão → resultado.</li></ul>
+<h4>4. Estúdio</h4><ul><li>Maca e bancada arrumadas.</li><li>Material descartável fechado: agulhas, cartuchos, luvas.</li><li>Autoclave e embalagens esterilizadas (passa muita confiança).</li><li>Tintas organizadas, a fachada e uma foto geral do espaço.</li></ul>
+<h4>5. Vídeos curtos (opcional)</h4><ul><li>Time-lapse de uma sessão, celular parado filmando de cima.</li><li>O momento em que você limpa a tatuagem pronta.</li><li>Reação do cliente (com autorização). Na vertical, 10 a 30 segundos.</li></ul>
+<h4>Como tirar</h4><ul><li><b>Luz de janela, sem flash.</b> Flash cria brilho e lava o preto.</li><li><b>Pele limpa e seca</b>, sem filme plástico nem pomada.</li><li><b>Câmera reta</b>, de frente para a tattoo, mostrando um pouco do corpo em volta.</li><li><b>Fundo neutro</b>: parede lisa, sem bagunça.</li><li><b>Câmera de trás</b> do celular. Toque na tela para focar.</li><li>Uma de perto (detalhe) e uma mais aberta (peça inteira).</li><li><b>Sem filtro e sem marca d’água.</b></li></ul>
+<h4>Evite</h4><ul><li>Foto tremida, escura ou com reflexo.</li><li>Print do Instagram ou foto que passou pelo WhatsApp.</li><li>Pele muito vermelha ou inchada, fundo poluído.</li></ul>
+</div></details>`;
+
+let S={},step=-1,tt;
+const $=i=>document.getElementById(i);
+const N=SECS.length;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const filled=f=>{const v=S[f.k];if(f.ty==='sty'||f.ty==='pct')return v&&Object.values(v).some(x=>x!=='');if(f.ty==='m')return v&&v.length;return v!=null&&String(v).trim()!==''};
+const secState=s=>{const fs=SECS[s].f,n=fs.filter(filled).length,req=fs.filter(f=>f.r&&!filled(f)).length;return n===0?'':req?'part':'done'};
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify({S,step}))}catch(e){}}
+
+function chips(name,opts,val,multi){return '<div class="chips">'+opts.map((o,i)=>{const id=name+'-'+i,ch=multi?(val||[]).includes(o):val===o;return `<input type="${multi?'checkbox':'radio'}" name="${name}" id="${id}" value="${esc(o)}"${ch?' checked':''}><label for="${id}">${esc(o)}</label>`}).join('')+'</div>'}
+
+function field(f){
+ const id='f-'+f.k,req=f.r?'<span class="req">obrigatório</span>':'',hint=f.h?`<span class="hint">${esc(f.h)}</span>`:'',v=S[f.k];
+ if(f.ty==='sty'){const o=v||{};return `<div class="q"><div class="ql">Estilos que você faz</div><div class="sty">${f.o.map((s,i)=>`<div class="row" data-sty="${esc(s)}"><div class="nm">${esc(s)}</div>${chips(id+'-'+i,['Não faço','Faço','Carro-chefe'],o[s])}</div>`).join('')}</div></div>`}
+ if(f.ty==='pct'){const o=v||{};return `<div class="q"><div class="ql">${esc(f.q)}</div>${hint}<div class="sty">${f.o.map((s,i)=>`<div class="row"><label class="nm" for="${id}-${i}">${esc(s)}</label><div class="num"><input type="text" inputmode="numeric" id="${id}-${i}" data-pct="${esc(s)}" placeholder="0" value="${esc(o[s]??'')}"><b>%</b></div></div>`).join('')}</div></div>`}
+ if(f.ty==='c'||f.ty==='m')return `<div class="q"><div class="ql">${esc(f.q)}${req}</div>${hint}${chips(id,f.o,v,f.ty==='m')}</div>`;
+ const val=esc(v??''),ph=f.ph?` placeholder="${esc(f.ph)}"`:'';
+ let inp;
+ if(f.ty==='a')inp=`<textarea id="${id}"${ph}>${val}</textarea>`;
+ else if(f.ty==='rs')inp=`<div class="num"><b>R$</b><input type="text" inputmode="numeric" id="${id}"${ph} value="${val}"></div>`;
+ else if(f.ty==='n')inp=`<div class="num"><input type="text" inputmode="numeric" id="${id}"${ph} value="${val}">${f.suf?`<b>${f.suf}</b>`:''}</div>`;
+ else inp=`<input type="${f.ty==='t'?'text':f.ty}" id="${id}"${ph} value="${val}"${f.ty==='email'?' autocomplete="email"':''}>`;
+ return `<div class="q"><label for="${id}">${esc(f.q)}${req}</label>${hint}${inp}</div>`;
+}
+
+function stepsRow(only){return '<div class="steps">'+SECS.map((s,i)=>only&&!only.includes(i)?'':`<button type="button" class="jump ${secState(i)}" data-go="${i}"><span class="d"></span>${esc(s.t)}</button>`).join('')+'</div>'}
+
+function render(){
+ const m=$('main');let h;
+ if(step<0){
+  h=`<div class="kick">Oi, Vinny</div><h1>Bora fechar o seu site.</h1><p class="lead">São ${N} etapas rápidas, com perguntas curtas. Quase tudo é tocar numa opção. Leva uns 20 minutos.</p>
+  <ul class="intro-list"><li><b>1</b><span>Responda o que souber. Pulou alguma? Sem problema, dá para voltar.</span></li><li><b>2</b><span>Fica tudo salvo sozinho neste celular. Pode fechar e continuar depois.</span></li><li><b>3</b><span>No final, um botão manda todas as respostas pelo WhatsApp.</span></li></ul>
+  ${Object.keys(S).length?'<p class="kick">Você já começou. Continue de onde parou:</p>'+stepsRow():''}`;
+ }else if(step<N){
+  const s=SECS[step];
+  h=`<div class="kick">Etapa ${step+1} de ${N}</div><h2>${esc(s.t)}</h2><p class="lead">${esc(s.d)}</p>${s.guide?GUIDE:''}${s.f.map(field).join('')}`;
+ }else{
+  const all=SECS.flatMap(s=>s.f),done=all.filter(filled).length,miss=SECS.map((s,i)=>s.f.some(f=>f.r&&!filled(f))?i:-1).filter(i=>i>=0);
+  const msg=build(),href='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg);
+  h=`<div class="kick">Última etapa</div><h2>Tudo pronto para enviar.</h2><p class="lead">Confira se ficou faltando algo e toque em enviar. O WhatsApp abre com a mensagem já escrita.</p>
+  <div class="sum"><div><b>${done}</b><span>de ${all.length} respostas</span></div><div><b>${miss.length?miss.length:'✓'}</b><span>${miss.length?'etapas com obrigatório vazio':'obrigatórios em dia'}</span></div></div>
+  ${miss.length?`<div class="miss"><p>Faltam campos obrigatórios em:</p>${stepsRow(miss)}</div>`:''}
+  <div class="send"><a class="btn wa" id="wa" href="${esc(href)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>Enviar pelo WhatsApp</a>
+  <button class="btn ghost" id="copy" type="button">Copiar as respostas</button></div>
+  <p class="note">Depois de enviar a mensagem, mande as fotos e a logo na mesma conversa, como <b>documento</b>, para não perder qualidade.</p>
+  <h2 style="font-size:22px;margin-top:26px">Prévia da mensagem</h2><pre class="prev" id="prev">${esc(msg)}</pre>`;
+ }
+ m.innerHTML='<div class="fade">'+h+'</div>';
+ $('back').hidden=step<0;
+ $('next').textContent=step<0?(Object.keys(S).length?'Continuar':'Começar'):step<N-1?'Próximo':step===N-1?'Revisar e enviar':'Voltar ao início';
+ $('cnt').textContent=step<0?'':step<N?`${step+1}/${N}`:'Envio';
+ $('bar').style.width=(step<0?0:Math.min(100,(step+1)/(N+1)*100))+'%';
+}
+
+function build(){
+ const out=['*Briefing do site — Vinny Silva Tattoo*',''];
+ SECS.forEach((s,i)=>{
+  const L=[];
+  s.f.forEach(f=>{
+   if(!filled(f))return;const v=S[f.k];
+   if(f.ty==='sty'){const fz=Object.entries(v).filter(([,x])=>x==='Faço').map(([k])=>k),cc=Object.entries(v).filter(([,x])=>x==='Carro-chefe').map(([k])=>k);if(cc.length)L.push('• Carro-chefe: '+cc.join(', '));if(fz.length)L.push('• Também faz: '+fz.join(', '));return}
+   if(f.ty==='pct'){L.push('• '+f.q.replace(' (em %)','')+':');Object.entries(v).forEach(([k,x])=>{if(x!=='')L.push('   – '+k+': '+x+'%')});return}
+   const val=f.ty==='m'?v.join(', '):f.ty==='rs'?'R$ '+v:f.suf?v+' '+f.suf:String(v).trim();
+   L.push('• '+f.q+': '+val);
+  });
+  if(L.length)out.push('*'+(i+1)+'. '+s.t+'*',...L,'');
+ });
+ return out.join('\n').trim();
+}
+
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),1800)}
+function go(n){step=n;save();render();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+
+function upd(e){
+ const t=e.target;if(step<0||step>=N||!t.id&&!t.name)return;
+ const sec=SECS[step];
+ if(t.dataset.pct){const f=sec.f.find(f=>f.ty==='pct');S[f.k]={...(S[f.k]||{}),[t.dataset.pct]:t.value.trim()}}
+ else{
+  const row=t.closest('[data-sty]');
+  if(row){const f=sec.f.find(f=>f.ty==='sty');S[f.k]={...(S[f.k]||{}),[row.dataset.sty]:t.value}}
+  else{
+   const key=(t.name||t.id).replace(/^f-/,'');const f=sec.f.find(f=>f.k===key);if(!f)return;
+   if(f.ty==='m')S[key]=[...document.querySelectorAll(`input[name="${t.name}"]:checked`)].map(x=>x.value);
+   else S[key]=t.value;
+  }
+ }
+ save();
+}
+
+function start(d){
+ let st=d&&d.S?d:null;
+ if(!st){try{st=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}}
+ if(st){S=st.S||{};step=Math.max(-1,Math.min(N,st.step|0));if(step>=0&&step<=N&&st.step==null)step=-1}
+ render();
+}
+
+document.addEventListener('input',upd);
+document.addEventListener('change',upd);
+document.addEventListener('click',async e=>{
+ const g=e.target.closest('[data-go]');if(g){go(+g.dataset.go);return}
+ if(e.target.closest('#copy')){const txt=build();try{await navigator.clipboard.writeText(txt);toast('Respostas copiadas')}catch(_){const r=document.createRange();r.selectNodeContents($('prev'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Texto selecionado. Toque em copiar.')}}
+});
+$('next').addEventListener('click',()=>go(step>=N?-1:step+1));
+$('back').addEventListener('click',()=>go(Math.max(-1,step-1)));
+
+window.claude?.hot?.snapshot?.(()=>({S,step}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??null);
+}
+</script>
+</body>
+</html>
